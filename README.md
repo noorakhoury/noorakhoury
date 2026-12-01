@@ -1,7 +1,6 @@
 # Hi, I'm Noora Khoury 👋
 
-Industrial Engineering & Management Student
-at Braude College of Engineering.
+Industrial Engineering & Management student specializing in Data Science at Braude. Skilled in Power BI, Python, Excel and SolidWorks. Seeking student roles in Operations, Production Planning or Data & BI Analysis.
 
 ## About Me
 
